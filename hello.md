@@ -1,0 +1,1 @@
+https://github.com/nadyagoncharenko/lockmy/blob/master/Устав%20проекта.docx
