@@ -7,4 +7,6 @@
 ![](https://user-images.githubusercontent.com/71124520/96875968-84b8b900-1480-11eb-9c7b-fe08a72774f1.jpg)
 
 
-2. 
+2. Сетевая диаграмма
+
+![](<img width="468" alt="set" src="https://user-images.githubusercontent.com/71124520/96875982-88e4d680-1480-11eb-8e68-370ea89cc395.png">)
