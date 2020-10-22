@@ -9,4 +9,4 @@
 
 2. Сетевая диаграмма
 
-![](<img width="468" alt="set" src="https://user-images.githubusercontent.com/71124520/96875982-88e4d680-1480-11eb-8e68-370ea89cc395.png">)
+![](https://user-images.githubusercontent.com/71124520/96875982-88e4d680-1480-11eb-8e68-370ea89cc395.png)
