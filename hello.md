@@ -8,32 +8,32 @@
 ***
 
 
-1. Основные этапы разработки и сроки
+1. **Основные этапы разработки и сроки**
 
 ![](https://user-images.githubusercontent.com/71124520/96877211-0a893400-1482-11eb-8fcb-5a0963f8932f.png)
 ![](https://user-images.githubusercontent.com/71124520/96877232-0fe67e80-1482-11eb-956c-32b784134faa.png)
 
-2. Диаграмма Ганта
+2. **Диаграмма Ганта**
 
 ![](https://user-images.githubusercontent.com/71124520/96875968-84b8b900-1480-11eb-9c7b-fe08a72774f1.jpg)
 
-3. Сетевая диаграмма
+3. **Сетевая диаграмма**
 
 ![](https://user-images.githubusercontent.com/71124520/96875982-88e4d680-1480-11eb-8e68-370ea89cc395.png)
 
-4. Список возможных рисков
+4. **Список возможных рисков**
 
 ![](https://user-images.githubusercontent.com/71124520/96876039-9bf7a680-1480-11eb-8a29-7ad3626536a1.png)
 
-5. Анализ рисков
+5. **Анализ рисков**
 
 ![](https://user-images.githubusercontent.com/71124520/96876062-a2861e00-1480-11eb-967b-b32a36d3928d.png)
 
-6. Стратегия управления рисками
+6. **Стратегия управления рисками**
 
 ![](https://user-images.githubusercontent.com/71124520/96876073-a7e36880-1480-11eb-8cc3-b4a722b459ab.png)
 
-7. Таблица затрат
+7. **Таблица затрат**
 
 ![](https://user-images.githubusercontent.com/71124520/96877137-f2191980-1481-11eb-85f2-270cb9b0c231.png)
 
