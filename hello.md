@@ -4,7 +4,7 @@
 
 1. Диаграмма Ганта
 
-![](https://github.com/nadyagoncharenko/images/issues/1#issue-727368810)
+![](https://user-images.githubusercontent.com/71124520/96875968-84b8b900-1480-11eb-9c7b-fe08a72774f1.jpg)
 
 
 2. 
