@@ -12,3 +12,4 @@
 - [Sidebar](_sidebar)
 
 [octet]: https://github.com/nadyagoncharenko/lockmy/wiki/octet
+[otchet1]: https://github.com/nadyagoncharenko/lockmy/wiki/Лабораторная-работа-5
