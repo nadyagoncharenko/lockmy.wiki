@@ -4,8 +4,8 @@
 
 1. Основные этапы разработки и сроки
 
-![] (https://user-images.githubusercontent.com/71124520/96877211-0a893400-1482-11eb-8fcb-5a0963f8932f.png)
-![] (https://user-images.githubusercontent.com/71124520/96877232-0fe67e80-1482-11eb-956c-32b784134faa.png)
+![](https://user-images.githubusercontent.com/71124520/96877211-0a893400-1482-11eb-8fcb-5a0963f8932f.png)
+![](https://user-images.githubusercontent.com/71124520/96877232-0fe67e80-1482-11eb-956c-32b784134faa.png)
 
 2. Диаграмма Ганта
 
@@ -30,5 +30,5 @@
 
 7. Таблица затрат
 
-![] (https://user-images.githubusercontent.com/71124520/96877137-f2191980-1481-11eb-85f2-270cb9b0c231.png)
+![](https://user-images.githubusercontent.com/71124520/96877137-f2191980-1481-11eb-85f2-270cb9b0c231.png)
 
