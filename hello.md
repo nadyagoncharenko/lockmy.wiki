@@ -4,4 +4,4 @@
 
 1. Диаграмма Ганта
 
-![](https://github.com/nadyagoncharenko/images/issues/1#issue-727368810)
+![] (https://github.com/nadyagoncharenko/images/issues/1#issue-727368810)
