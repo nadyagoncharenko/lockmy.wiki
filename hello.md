@@ -10,3 +10,15 @@
 2. Сетевая диаграмма
 
 ![](https://user-images.githubusercontent.com/71124520/96875982-88e4d680-1480-11eb-8e68-370ea89cc395.png)
+
+3. Список возможных рисков
+
+![](https://user-images.githubusercontent.com/71124520/96876039-9bf7a680-1480-11eb-8a29-7ad3626536a1.png)
+
+4. Анализ рисков
+
+![](https://user-images.githubusercontent.com/71124520/96876062-a2861e00-1480-11eb-967b-b32a36d3928d.png)
+
+5. Стратегия управления рисками
+
+![](https://user-images.githubusercontent.com/71124520/96876073-a7e36880-1480-11eb-8cc3-b4a722b459ab.png)
